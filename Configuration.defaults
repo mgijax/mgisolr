@@ -1,2 +1,2 @@
 # path to the Solr installation directory
-SOLR_PATH    /usr/local/mgi/solr9/solr-9.10.1/ 
+SOLR_PATH    /usr/local/mgi/solr9/solr-9.11.0/ 
